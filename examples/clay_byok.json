@@ -1,0 +1,18 @@
+{
+  "clay_http_api_enrichment": {
+    "method": "POST",
+    "endpoint": "https://S6GOlHjpacjcnw8d5.apify.actor/query",
+    "headers": {
+      "Authorization": "Bearer YOUR_APIFY_TOKEN",
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "state": "FL",
+      "recordType": "pay_item",
+      "maxItems": 25
+    },
+    "write_to_table_list_path": "items",
+    "sculptor_spec_url": "https://apify.com/mellowbot/us-state-dot-bid-tabs-unit-prices.md",
+    "note": "Server Actor automatically caps JSON payload under 200 KB for Clay cell limits."
+  }
+}

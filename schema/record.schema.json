@@ -1,0 +1,181 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "US State DOT Highway Bid Tabs & Unit Prices Sample Dataset",
+  "type": "object",
+  "properties": {
+    "state": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "State",
+      "description": "Field `state` from us-state-dot-bid-tabs-unit-prices.",
+      "example": "FL"
+    },
+    "agency": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Agency",
+      "description": "Field `agency` from us-state-dot-bid-tabs-unit-prices.",
+      "example": "FDOT"
+    },
+    "contract_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Contract Id",
+      "description": "Field `contract_id` from us-state-dot-bid-tabs-unit-prices.",
+      "example": "T1937"
+    },
+    "letting_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Letting Date",
+      "description": "Field `letting_date` from us-state-dot-bid-tabs-unit-prices.",
+      "example": "2026-10-28"
+    },
+    "county": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "County",
+      "description": "Field `county` from us-state-dot-bid-tabs-unit-prices.",
+      "example": "HARDEE"
+    },
+    "district": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "District",
+      "description": "Field `district` from us-state-dot-bid-tabs-unit-prices.",
+      "example": "District 1"
+    },
+    "contractor_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Contractor Name",
+      "description": "Field `contractor_name` from us-state-dot-bid-tabs-unit-prices.",
+      "example": "C.W. ROBERTS CONTRACTING, INC."
+    },
+    "vendor_rank": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Vendor Rank",
+      "description": "Field `vendor_rank` from us-state-dot-bid-tabs-unit-prices.",
+      "example": 4
+    },
+    "is_winning_bid": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Is Winning Bid",
+      "description": "Field `is_winning_bid` from us-state-dot-bid-tabs-unit-prices.",
+      "example": 0
+    },
+    "pay_item_code": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Pay Item Code",
+      "description": "Field `pay_item_code` from us-state-dot-bid-tabs-unit-prices.",
+      "example": "0334-1-55"
+    },
+    "item_description": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Item Description",
+      "description": "Field `item_description` from us-state-dot-bid-tabs-unit-prices.",
+      "example": "SUPERPAVE ASPHALTIC CONCRETE, TRAFFIC E, PG76-22"
+    },
+    "quantity": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "title": "Quantity",
+      "description": "Field `quantity` from us-state-dot-bid-tabs-unit-prices.",
+      "example": 29551.9
+    },
+    "unit": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Unit",
+      "description": "Field `unit` from us-state-dot-bid-tabs-unit-prices.",
+      "example": "TN"
+    },
+    "unit_price_usd": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "title": "Unit Price Usd",
+      "description": "Field `unit_price_usd` from us-state-dot-bid-tabs-unit-prices.",
+      "example": 170.44
+    },
+    "extended_amount_usd": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "title": "Extended Amount Usd",
+      "description": "Field `extended_amount_usd` from us-state-dot-bid-tabs-unit-prices.",
+      "example": 5036825.84
+    },
+    "vendor_total_bid_usd": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "title": "Vendor Total Bid Usd",
+      "description": "Field `vendor_total_bid_usd` from us-state-dot-bid-tabs-unit-prices.",
+      "example": 25776312.04
+    },
+    "pct_of_low_bid": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "title": "Pct Of Low Bid",
+      "description": "Field `pct_of_low_bid` from us-state-dot-bid-tabs-unit-prices.",
+      "example": 117.2
+    },
+    "arithmetic_verified": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Arithmetic Verified",
+      "description": "Field `arithmetic_verified` from us-state-dot-bid-tabs-unit-prices.",
+      "example": 1
+    },
+    "extraction_method": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Extraction Method",
+      "description": "Field `extraction_method` from us-state-dot-bid-tabs-unit-prices.",
+      "example": "dot_pdf_layout_verified"
+    }
+  },
+  "required": [
+    "state"
+  ]
+}
