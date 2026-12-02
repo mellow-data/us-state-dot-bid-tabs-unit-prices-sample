@@ -1,10 +1,16 @@
+<p align="center">
+  <img src="https://mellowdata.net/logo.png" alt="Mellow Data logo" width="72" height="72">
+</p>
+
 # US State DOT Highway Bid Tabs & Unit Prices Sample Dataset
 
 Sample of itemized US State DOT highway and bridge bid tabulations (FDOT, VDOT, NYSDOT) with contractor unit prices plus quantities and vendor rankings.
 
-This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live production database (**31,793 records** as of 2026-11-29).
+This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live Mellow Data database (**34,396 records**; query `GET https://api.mellowdata.net/v1/health` for exact live counts).
 
-**Full live API and MCP Server on Apify:** [https://apify.com/mellowbot/us-state-dot-bid-tabs-unit-prices](https://apify.com/mellowbot/us-state-dot-bid-tabs-unit-prices) ($18 / 1,000 records)
+**Direct REST API & Remote MCP (Mellow Data):** [https://mellowdata.net](https://mellowdata.net) (`https://api.mellowdata.net/v1/dot-bids` | `https://api.mellowdata.net/mcp`)
+
+**Apify Store Actor:** [https://apify.com/mellowbot/us-state-dot-bid-tabs-unit-prices](https://apify.com/mellowbot/us-state-dot-bid-tabs-unit-prices) ($18 / 1,000 records)
 
 ## Common Use Cases
 
@@ -78,3 +84,7 @@ curl -X POST "https://S6GOlHjpacjcnw8d5.apify.actor/query" \
 - Apify Store Actor & Interactive Input UI: https://apify.com/mellowbot/us-state-dot-bid-tabs-unit-prices
 - Apify LLM Markdown Spec (for Clay Sculptor / agents): https://apify.com/mellowbot/us-state-dot-bid-tabs-unit-prices.md
 - Apify MCP Server Registry: https://mcp.apify.com?tools=mellowbot/us-state-dot-bid-tabs-unit-prices
+- Mellow Data Portal & Direct API Keys: https://mellowdata.net
+- Direct Edge REST Endpoint: `https://api.mellowdata.net/v1/dot-bids` (health: `https://api.mellowdata.net/v1/health`)
+- Direct Remote MCP Endpoint: `https://api.mellowdata.net/mcp`
+- Support: `hello@mellowdata.net`
